@@ -21,7 +21,9 @@ Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 <br /> <br />
 
 ## [Unreleased]
-
+## 2026-1207
+**Added**
+- "Copy From" Tool im "new" und "edit" Workflow hinzugefügt. [https://github.com/awn-be/vertigis_admin/issues/27](https://github.com/awn-be/vertigis_admin/issues/27)
 
 ## [Released]
 
