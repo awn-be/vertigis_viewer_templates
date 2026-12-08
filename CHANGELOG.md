@@ -27,6 +27,7 @@ Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 **Changed**
 - Geometrie erfassen: "Location" geändert auf "Geometrie"
+- Auf Ergebnis zoomen: Workflow hinterlegt. Bei Punkt-Geometrien zoomt es nun auf Massstag 1:5'000 https://github.com/awn-be/vertigis_admin/issues/6
 
 ## [Released]
 
